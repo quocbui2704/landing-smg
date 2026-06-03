@@ -2,6 +2,7 @@ import InfraCore3D from "./components/InfraCore3D";
 import InfrastructureLayers from "./components/InfrastructureLayers";
 import FinalEnterpriseSections from "./components/FinalEnterpriseSections";
 import EnterpriseExpansion from "./components/EnterpriseExpansion";
+import PricingSection from "./components/PricingSection";
 
 import {
   ArrowRight,
@@ -55,7 +56,8 @@ export default function Home() {
             <a href="#layers">Infrastructure</a>
             <a href="#partners">SEA Network</a>
             <a href="#stack">Stack</a>
-            <a href="#partners">Partners</a>
+            <a href="#pricing">Pricing</a>
+            <a href="/partners">Partners</a>
           </div>
 
           <a
@@ -198,6 +200,13 @@ export default function Home() {
             </p>
           </div>
 
+          <a
+            href="/partners"
+            className="mt-8 inline-flex rounded-full border border-white/15 bg-white/[0.04] px-6 py-3 text-sm font-black text-white/80 hover:bg-white/[0.08]"
+          >
+            View Full Partner Network
+          </a>
+
           <div className="partner-wall mt-16">
             {partners.map((p) => (
               <div key={p} className="partner-tile">
@@ -221,6 +230,8 @@ export default function Home() {
         </button>
       </section>
     
+      <PricingSection />
+
       <EnterpriseExpansion />
 
       <footer className="border-t border-white/10 bg-[#08050b] px-6 py-20">
